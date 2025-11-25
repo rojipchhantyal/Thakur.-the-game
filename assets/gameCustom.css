@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Science Gothic", sans-serif;
+}
+:root{
+    --main-color: rgb(95, 0, 75);
+    --secondary-color: rgb(255, 223, 249);
+}
+body{
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    background: url(./images/bgc.jpg);
+}
+
+#board{
+    background-color: #eaeaea27;
+}
+#gameOverPopup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    height: 68vh;
+    width: 46vw;
+    transform: translate(-50%, -50%);
+    background: url(./images/angryThakurFace.jpg);
+    overflow: hidden;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 30px 50px;
+    text-align: center;
+    border-radius: 20px;
+    display: none;
+    z-index: 10;
+}
+#gameOverPopup h1{
+    color: var(--secondary-color);
+    padding-top: 92px;
+}
+#gameOverPopup p{
+    color: var(--secondary-color);
+    padding-top: 22px;
+}
+span{
+    color: red;
+}
+#levelCompletePopup{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.85);
+    padding: 30px 50px;
+    text-align: center;
+    border-radius: 15px;
+    display: none; /* hide by default */
+    z-index: 10;
+}
+#levelCompletePopup h1{
+    color: var(--secondary-color);
+    padding-top: 92px;
+}
+#levelCompletePopup p{
+    color: var(--secondary-color);
+    padding-top: 22px;
+}
+#levelCompletePopup{
+    background-image: url(./images/happyThakurr.jpg);
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    height: 68vh;
+    width: 46vw;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 30px 50px;
+    text-align: center;
+    border-radius: 20px;
+    display: none;
+    z-index: 10;
+}
+#gameOverPopup button,
+#levelCompletePopup button{
+    padding: 4px 12px 4px 12px;
+    font-weight: 700;
+    font-size: 22px;
+    border-radius: 16px;
+    border: solid 2px var(--main-color);
+    background-color: var(--secondary-color);
+    color: var(--main-color);
+    transition: all 0.3s ease-in-out;
+    margin-top: 26px;
+}
+#gameOverPopup button:hover,
+#levelCompletePopup button:hover{
+    background-color: var(--main-color);
+    color: var(--secondary-color);
+}
+
+.destin{
+    height: 30vh;
+    width: 8vw;
+    position: fixed;
+    top: 200px;
+    right: 344px;
+    object-fit: contain;
+    overflow: hidden;
+    border: 2px solid var(--main-color);
+    border-radius: 8px;
+    background: url(./images/destination.jpg);
+    display: flex;
+    align-items: end;
+}
+.destin span{
+    font-size: 8px;
+    font-weight: bold;
+    color: pink;
+}

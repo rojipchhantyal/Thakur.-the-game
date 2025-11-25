@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help him !</title>
+    <link rel="stylesheet" href="./assets/gameCustom.css">
+    <script src="./assets/gameEngine.js" defer></script>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+    />
+
+</head>
+<body>
+    <canvas id="board">
+
+    </canvas>
+    <div id="gameOverPopup">
+        <h1>You Broke Thakur Heart !</h1>
+        <p>Thakur: "I tried to reach her in every way I knew, every step I took was toward her… but life had other plans, and now all I can do is remember what I cannot have."</p>
+        <p><span id="finalScore">0</span> Step left to Love!</p>
+        <button id="restartBtn">restart</button>
+    </div>
+    <div class="audios">
+        <audio id="backgroundSound" src="./assets/audio/backgroundSound.mp3"></audio>
+        <audio id="clickSound" src="./assets/audio/clickSound.mp3"></audio>
+        <audio id="happySound" src="./assets/audio/happySound.mp3"></audio>
+        <audio id="sadSound" src="./assets/audio/sandSound.mp3"></audio>
+    </div>
+    <div id="levelCompletePopup">
+        <h1>Thakur Has Reach His Distination</h1>
+        <p>Thakur: “Every obstacle, every lonely night… it led me here. I see her again… and you carried me to this moment. Thank you.”</p>
+        <button id="nextLevelBtn">continue</button>
+    </div>
+    <div class="destin">
+        <span>I will wailt for you my Thakur!</span>
+    </div>
+</body>
+</html>
